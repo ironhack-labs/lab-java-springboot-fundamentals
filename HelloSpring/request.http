@@ -1,0 +1,22 @@
+###
+GET http://localhost:8080/api/hello
+
+###
+GET http://localhost:8080/api/hello/John
+###
+GET http://localhost:8080/api/add/5/3
+
+###
+GET http://localhost:8080/api/multiply/4/6
+
+###
+GET http://localhost:8080/api/weather/temperature
+
+###
+GET http://localhost:8080/api/weather/all
+
+###
+GET http://localhost:8080/api/time
+
+###
+GET http://localhost:8080/api/all
